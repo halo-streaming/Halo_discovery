@@ -838,29 +838,12 @@ dependencies = [
 ]
 
 [[package]]
-name = "halo-discovery"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "clap",
- "halod",
- "quinn",
- "rcgen",
- "rustls",
- "rustls-pki-types",
- "tokio",
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
-name = "halod"
+name = "halo"
 version = "0.1.0"
 dependencies = [
  "anyhow",
  "base32",
  "bytes",
- "clap",
  "ed25519-dalek",
  "local-ip-address",
  "moq-native-ietf",
@@ -876,8 +859,23 @@ dependencies = [
  "tempfile",
  "tokio",
  "tracing",
- "tracing-subscriber",
  "url",
+]
+
+[[package]]
+name = "halo-discovery"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "halo",
+ "quinn",
+ "rcgen",
+ "rustls",
+ "rustls-pki-types",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
 ]
 
 [[package]]
