@@ -379,7 +379,7 @@ mod tests {
     }
 
     #[tokio::test]
-    #[ignore = "requires ../halod/vid/test.mp4, ffmpeg, and free UDP port 4443"]
+    #[ignore = "requires ../halo/vid/test.mp4, ffmpeg, and free UDP port 4443"]
     async fn end_to_end_rendezvous_punches_and_streams_fmp4() {
         use tokio::io::AsyncReadExt;
 
@@ -390,7 +390,7 @@ mod tests {
 
         let pub_node_id = [0x11u8; 32];
         let sub_node_id = [0x22u8; 32];
-        let video = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../halod/vid/test.mp4");
+        let video = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../halo/vid/test.mp4");
 
         let publisher = halo::Publisher::bind_with_discovery(&video, pub_node_id, Some(server_addr))
             .await
